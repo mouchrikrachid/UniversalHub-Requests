@@ -1,0 +1,44 @@
+name: Public OpenAPI review request
+description: Request a public operations inventory for a small OpenAPI JSON document.
+title: "[API review] "
+labels: ["customer-request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This issue is public. Never paste credentials, confidential APIs or personal information. Only include data you have permission to share publicly. No purchase required.
+  - type: dropdown
+    id: request_type
+    attributes:
+      label: Request type
+      options:
+        - OpenAPI operation inventory
+        - Initial integration readiness assessment
+    validations:
+      required: true
+  - type: textarea
+    id: goal
+    attributes:
+      label: What result would help you?
+      description: Describe the expected outcome briefly, without addresses or secrets.
+      placeholder: "Identify methods, paths and operationIds in this public API description."
+    validations:
+      required: true
+  - type: textarea
+    id: openapi
+    attributes:
+      label: Public OpenAPI JSON excerpt
+      description: Public, small (< 12,000 characters), valid JSON only. Do not provide private specs or credentials.
+      render: json
+      placeholder: '{"openapi":"3.0.3","paths":{"/orders":{"get":{"operationId":"listOrders"}}}}'
+    validations:
+      required: true
+  - type: checkboxes
+    id: consent
+    attributes:
+      label: Consent and public-data rights
+      options:
+        - label: "I own this excerpt or may share it publicly, and agree to its processing for a public reply in this issue."
+          required: true
+        - label: "I understand that the issue and any public reply are visible to everyone, and I did not include confidential or personal data."
+          required: true
