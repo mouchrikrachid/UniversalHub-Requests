@@ -2,7 +2,20 @@
 
 A simple public channel for requesting a free, bounded **OpenAPI operations inventory** or **OpenAPI readiness preview** of a public OpenAPI 3 JSON excerpt. Maintained by Licentico.
 
-[Open a public request](../../issues/new?template=public-api-review.yml)
+[Request a free OpenAPI review](../../issues/new?template=public-api-review.yml)
+
+## What you get
+
+- **Operation inventory:** HTTP methods, paths and operation IDs extracted from your public document.
+- **Readiness preview:** an aggregate document readiness score and check counts before integration.
+
+## How to request a review
+
+1. Open the request form and select the result you need.
+2. Describe your integration goal and paste a public OpenAPI 3 JSON excerpt (under 12,000 characters, up to 40 operations).
+3. Confirm both public-data consent statements and submit. Check your issue for the result.
+
+If you need a more detailed assessment, mention that in your goal. Any private delivery or paid engagement must be agreed separately.
 
 **Everything posted in a GitHub issue is public.** Do not include private APIs, secrets, access tokens, passwords, personal records, customer data, or confidential documents. Only submit OpenAPI JSON you are authorised to publish. For confidential work, request an appropriate private route without posting the materials.
 
