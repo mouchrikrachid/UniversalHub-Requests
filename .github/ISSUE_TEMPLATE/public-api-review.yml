@@ -1,5 +1,5 @@
 name: Public OpenAPI review request
-description: Request a public operations inventory for a small OpenAPI JSON document.
+description: Request a public operations inventory or preliminary readiness preview of OpenAPI 3 JSON.
 title: "[API review] "
 labels: ["customer-request"]
 body:
@@ -11,9 +11,10 @@ body:
     id: request_type
     attributes:
       label: Request type
-      description: "This public form offers a bounded OpenAPI operations inventory only."
+      description: "Choose an operations inventory or a preliminary document readiness preview. No live API audit or provider identity verification."
       options:
         - OpenAPI operation inventory
+        - OpenAPI readiness preview
       default: 0
     validations:
       required: true
