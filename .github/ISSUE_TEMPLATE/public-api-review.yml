@@ -11,9 +11,10 @@ body:
     id: request_type
     attributes:
       label: Request type
+      description: "This public form offers a bounded OpenAPI operations inventory only."
       options:
         - OpenAPI operation inventory
-        - Initial integration readiness assessment
+      default: 0
     validations:
       required: true
   - type: textarea
