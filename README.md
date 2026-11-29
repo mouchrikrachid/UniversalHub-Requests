@@ -1,6 +1,6 @@
 # UniversalHub — Public Service Requests
 
-A simple public channel for requesting a free, bounded **OpenAPI operations inventory** or an initial integration-readiness assessment. Maintained by Licentico.
+A simple public channel for requesting a free, bounded **OpenAPI operations inventory**. Maintained by Licentico.
 
 [Open a public request](../../issues/new?template=public-api-review.yml)
 
